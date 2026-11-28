@@ -2,7 +2,8 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F4F6FC">
+    android:background="@color/background"
+    android:fillViewport="true">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -10,17 +11,20 @@
         android:orientation="vertical"
         android:padding="20dp">
 
+        <!-- NASLOV APLIKACIJE -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="60dp"
             android:gravity="center_vertical"
             android:text="@string/app_name"
-            android:textColor="#FFFFFF"
+            android:textColor="@color/white"
             android:textSize="24sp"
             android:textStyle="bold"
-            android:background="#263F68"
+            android:background="@color/primary"
             android:padding="15dp"/>
 
+
+        <!-- GLAVNI NASLOV -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -28,21 +32,25 @@
             android:text="@string/choose_device"
             android:textSize="23sp"
             android:textStyle="bold"
-            android:textColor="#263F68"/>
+            android:textColor="@color/primary"/>
 
+
+        <!-- OPIS -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="6dp"
             android:text="@string/choose_device_description"
-            android:textSize="14sp"/>
+            android:textSize="14sp"
+            android:textColor="@color/text_secondary"/>
+
 
         <!-- RACUNALNIK -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="110dp"
             android:layout_marginTop="20dp"
-            android:background="#FFFFFF"
+            android:background="@drawable/bg_device_card"
             android:gravity="center_vertical"
             android:orientation="horizontal"
             android:padding="15dp"
@@ -65,17 +73,19 @@
                 android:layout_marginStart="15dp"
                 android:text="@string/computer_description"
                 android:textSize="16sp"
-                android:textColor="#263F68"
+                android:textColor="@color/primary"
                 android:clickable="true"
                 android:focusable="true"/>
+
         </LinearLayout>
+
 
         <!-- TELEFON -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="110dp"
             android:layout_marginTop="15dp"
-            android:background="#FFFFFF"
+            android:background="@drawable/bg_device_card"
             android:gravity="center_vertical"
             android:orientation="horizontal"
             android:padding="15dp"
@@ -98,17 +108,19 @@
                 android:layout_marginStart="15dp"
                 android:text="@string/phone_description"
                 android:textSize="16sp"
-                android:textColor="#263F68"
+                android:textColor="@color/primary"
                 android:clickable="true"
                 android:focusable="true"/>
+
         </LinearLayout>
+
 
         <!-- TISKALNIK -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="110dp"
             android:layout_marginTop="15dp"
-            android:background="#FFFFFF"
+            android:background="@drawable/bg_device_card"
             android:gravity="center_vertical"
             android:orientation="horizontal"
             android:padding="15dp"
@@ -131,19 +143,24 @@
                 android:layout_marginStart="15dp"
                 android:text="@string/printer_description"
                 android:textSize="16sp"
-                android:textColor="#263F68"
+                android:textColor="@color/primary"
                 android:clickable="true"
                 android:focusable="true"/>
+
         </LinearLayout>
 
+
+        <!-- INFORMACIJSKI OKVIR -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="25dp"
             android:padding="15dp"
-            android:background="#E4ECFA"
+            android:background="@color/primary_light"
             android:text="@string/reservation_help"
-            android:textColor="#263F68"/>
+            android:textColor="@color/primary"
+            android:textSize="14sp"/>
 
     </LinearLayout>
+
 </ScrollView>
