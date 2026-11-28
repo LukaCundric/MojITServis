@@ -80,21 +80,21 @@ Spodaj so prikazani posnetki zaslona aplikacije in njenih posameznih funkcionaln
       <strong>Začetni zaslon</strong><br><br>
       <img src="https://github.com/user-attachments/assets/1bd7f890-0876-4e3d-ae8f-6943ceafbea0" width="250" alt="Začetni zaslon"/>
       <br>
-      Glavni zaslon aplikacije Moj IT Servis.
+      Glavni zaslon aplikacije Moj IT Servis in izbira naprave.
     </td>
     <td align="center" width="50%">
-      <strong>Izbira naprave</strong><br><br>
+      <strong>Izgled Obrazca</strong><br><br>
       <img src="https://github.com/user-attachments/assets/713542b0-3f38-4766-96db-6d26678b4119" width="250" alt="Izbira naprave"/>
       <br>
-      Izbira računalnika, telefona ali tiskalnika.
+      Prikazan 1.del obrazca
     </td>
   </tr>
   <tr>
     <td align="center">
-      <strong>Obrazec za rezervacijo</strong><br><br>
+      <strong>Izgled obrazca</strong><br><br>
       <img src="https://github.com/user-attachments/assets/d4f2cd23-c6fd-462f-ba41-e8b5f7fe5f3c" width="250" alt="Obrazec za rezervacijo"/>
       <br>
-      Vnos kontaktnih podatkov in opisa težave.
+      Prikazan 2.del obrazca
     </td>
     <td align="center">
       <strong>Izbira vrste posega</strong><br><br>
