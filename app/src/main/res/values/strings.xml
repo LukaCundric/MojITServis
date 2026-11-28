@@ -1,7 +1,10 @@
 <resources>
 
+    <!-- OSNOVNO -->
     <string name="app_name">Moj IT Servis</string>
+    <string name="default_device">Naprava</string>
 
+    <!-- ZAČETNI ZASLON -->
     <string name="choose_device">Izberite napravo</string>
     <string name="choose_device_description">Za katero napravo potrebujete servis?</string>
 
@@ -15,6 +18,10 @@
 
     <string name="reservation_help">Kako poteka rezervacija?\nIzberite napravo, izpolnite obrazec in potrdite zahtevek.</string>
 
+
+    <!-- NASLOV IN KONTAKTNI PODATKI -->
+    <string name="device_title">Rezervacija • %1$s</string>
+
     <string name="contact_title">Kontaktni podatki</string>
     <string name="contact_description">Vnesite podatke za rezervacijo termina.</string>
 
@@ -23,19 +30,9 @@
     <string name="phone_number">Telefon</string>
     <string name="problem">Opis težave</string>
 
+
+    <!-- VRSTA POSEGA -->
     <string name="service_type">Vrsta posega</string>
-    <string name="appointment_title">Termin obiska</string>
-    <string name="date">Datum</string>
-    <string name="time">Ura</string>
-
-    <string name="contact_method">Način kontakta</string>
-    <string name="email_contact">E-pošta</string>
-    <string name="call_contact">Telefonski klic</string>
-    <string name="sms_contact">SMS</string>
-
-    <string name="confirm_reservation">POTRDI REZERVACIJO</string>
-    <string name="select_date">Izberite datum</string>
-    <string name="select_time">Izberite uro</string>
 
     <string-array name="service_types">
         <item>Diagnostika</item>
@@ -43,5 +40,62 @@
         <item>Nadgradnja</item>
         <item>Drugo</item>
     </string-array>
+
+
+    <!-- TERMIN OBISKA -->
+    <string name="appointment_title">Termin obiska</string>
+    <string name="date">Datum</string>
+    <string name="time">Ura</string>
+
+    <string name="select_date">Izberite datum</string>
+    <string name="select_time">Izberite uro</string>
+
+    <string name="date_prefix">Datum: %1$s</string>
+    <string name="time_prefix">Ura: %1$s</string>
+
+
+    <!-- NACIN KONTAKTA -->
+    <string name="contact_method">Način kontakta</string>
+
+    <string name="email_contact">E-pošta</string>
+    <string name="call_contact">Telefonski klic</string>
+    <string name="sms_contact">SMS</string>
+
+    <string name="selected_contact">Izbran način kontakta: %1$s</string>
+
+
+    <!-- PREVERJANJE OBRAZCA -->
+    <string name="enter_name">Vnesite ime in priimek</string>
+    <string name="enter_valid_email">Vnesite veljaven e-poštni naslov</string>
+    <string name="enter_phone">Vnesite telefonsko številko</string>
+    <string name="enter_problem">Opišite težavo</string>
+
+    <string name="select_date_error">Izberite datum rezervacije!</string>
+    <string name="select_time_error">Izberite uro rezervacije!</string>
+    <string name="select_contact_error">Izberite način kontakta!</string>
+    <string name="past_date_error">Datum ne sme biti v preteklosti!</string>
+
+
+    <!-- POVZETEK REZERVACIJE -->
+    <string name="summary_device">Naprava: %1$s</string>
+    <string name="summary_service">Vrsta posega: %1$s</string>
+    <string name="summary_name">Ime: %1$s</string>
+    <string name="summary_date">Datum: %1$s</string>
+    <string name="summary_time">Ura: %1$s</string>
+    <string name="summary_contact">Kontakt: %1$s</string>
+
+
+    <!-- POTRDITEV REZERVACIJE -->
+    <string name="confirm_title">Potrditev zahtevka</string>
+    <string name="confirm_question">Želite potrditi rezervacijo?</string>
+
+    <string name="confirm_button">POTRDI</string>
+    <string name="cancel_button">PREKLIČI</string>
+
+    <string name="success_message">Rezervacija je bila uspešno oddana!</string>
+
+
+    <!-- GUMB ZA POTRDITEV -->
+    <string name="confirm_reservation">POTRDI REZERVACIJO</string>
 
 </resources>

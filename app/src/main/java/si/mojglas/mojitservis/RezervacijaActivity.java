@@ -202,7 +202,7 @@ public class RezervacijaActivity extends AppCompatActivity {
         String problem = edtProblem.getText().toString().trim();
 
         if (name.isEmpty()) {
-            edtName.setError("Vnesite ime in priimek");
+            edtName.setError(getString(R.string.enter_name));
             edtName.requestFocus();
             return false;
         }
@@ -210,19 +210,19 @@ public class RezervacijaActivity extends AppCompatActivity {
         if (email.isEmpty() ||
                 !android.util.Patterns.EMAIL_ADDRESS.matcher(email).matches()) {
 
-            edtEmail.setError("Vnesite veljaven e-poštni naslov");
+            edtEmail.setError(getString(R.string.enter_valid_email));
             edtEmail.requestFocus();
             return false;
         }
 
         if (phone.isEmpty()) {
-            edtPhone.setError("Vnesite telefonsko številko");
+            edtPhone.setError(getString(R.string.enter_phone));
             edtPhone.requestFocus();
             return false;
         }
 
         if (problem.isEmpty()) {
-            edtProblem.setError("Opišite težavo");
+            edtProblem.setError(getString(R.string.enter_problem));
             edtProblem.requestFocus();
             return false;
         }
@@ -304,7 +304,7 @@ public class RezervacijaActivity extends AppCompatActivity {
 
                     Toast.makeText(
                             this,
-                            "Rezervacija je bila uspešno oddana!",
+                            getString(R.string.success_message),
                             Toast.LENGTH_LONG
                     ).show();
 
