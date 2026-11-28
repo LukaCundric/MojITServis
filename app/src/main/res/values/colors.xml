@@ -1,16 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
+    <!-- GLAVNE BARVE -->
     <color name="primary">#263F68</color>
     <color name="primary_dark">#192D4C</color>
     <color name="primary_light">#E5EDFA</color>
 
+    <!-- OZADJE -->
     <color name="background">#F4F6FC</color>
     <color name="white">#FFFFFF</color>
 
+    <!-- BESEDILA -->
     <color name="text_primary">#263F68</color>
     <color name="text_secondary">#78869C</color>
 
+    <!-- DODATNE BARVE -->
     <color name="accent">#4779C5</color>
     <color name="success">#26966B</color>
     <color name="error">#D94C4C</color>
