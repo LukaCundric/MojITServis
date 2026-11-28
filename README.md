@@ -92,13 +92,13 @@ Spodaj so prikazani posnetki zaslona aplikacije in njenih posameznih funkcionaln
   <tr>
     <td align="center">
       <strong>Izgled obrazca</strong><br><br>
-      <img width="1080" height="2102" alt="Screenshot_20261128_173234" src="https://github.com/user-attachments/assets/c9612e76-0290-476b-9e18-f6e352d41d1d" />
+      <img width="250" alt="Screenshot_20261128_173234" src="https://github.com/user-attachments/assets/c9612e76-0290-476b-9e18-f6e352d41d1d" />
       <br>
       Prikazan 2.del obrazca
     </td>
     <td align="center">
       <strong>Izbira vrste posega</strong><br><br>
-      <img width="1080" height="2114" alt="Screenshot_20261128_173253" src="https://github.com/user-attachments/assets/7d7fbe2d-6007-4976-97d7-f7d058d6174b" />
+      <img width="250" alt="Screenshot_20261128_173253" src="https://github.com/user-attachments/assets/7d7fbe2d-6007-4976-97d7-f7d058d6174b" />
       <br>
       Izbira servisnega posega s pomočjo Spinner.
     </td>
@@ -106,13 +106,13 @@ Spodaj so prikazani posnetki zaslona aplikacije in njenih posameznih funkcionaln
   <tr>
     <td align="center">
       <strong>Izbira datuma</strong><br><br>
-     <img width="1080" height="2111" alt="Screenshot_20261128_173310" src="https://github.com/user-attachments/assets/cbf6db55-6a95-45cf-bc60-c69117a14ed3" />
+     <img width="250" alt="Screenshot_20261128_173310" src="https://github.com/user-attachments/assets/cbf6db55-6a95-45cf-bc60-c69117a14ed3" />
       <br>
       Izbira termina s pomočjo DatePickerDialog.
     </td>
     <td align="center">
       <strong>Izbira ure</strong><br><br>
-      <img width="1080" height="2107" alt="Screenshot_20261128_173320" src="https://github.com/user-attachments/assets/e9e7255d-1b00-4218-bd6a-d1fc8ee2c468" />
+      <img width="250" alt="Screenshot_20261128_173320" src="https://github.com/user-attachments/assets/e9e7255d-1b00-4218-bd6a-d1fc8ee2c468" />
       <br>
       Izbira ure s pomočjo TimePickerDialog.
     </td>
@@ -120,13 +120,13 @@ Spodaj so prikazani posnetki zaslona aplikacije in njenih posameznih funkcionaln
   <tr>
     <td align="center">
       <strong>Potrditev rezervacije</strong><br><br>
-      <img width="1080" height="2107" alt="Screenshot_20261128_173415" src="https://github.com/user-attachments/assets/da536301-2d36-47d3-a136-1a98f2c36b9a" />
+      <img width="250" alt="Screenshot_20261128_173415" src="https://github.com/user-attachments/assets/da536301-2d36-47d3-a136-1a98f2c36b9a" />
       <br>
       Prikaz povzetka in potrditev zahtevka.
     </td>
     <td align="center">
       <strong>Uspešno oddana rezervacija</strong><br><br>
-      <img width="1080" height="2105" alt="Screenshot_20261128_173435" src="https://github.com/user-attachments/assets/1affd602-9fc9-4cfe-8f2f-1804a147b78a" />
+      <img width="250" alt="Screenshot_20261128_173435" src="https://github.com/user-attachments/assets/1affd602-9fc9-4cfe-8f2f-1804a147b78a" />
       <br>
       Obvestilo o uspešni potrditvi rezervacije.
     </td>
