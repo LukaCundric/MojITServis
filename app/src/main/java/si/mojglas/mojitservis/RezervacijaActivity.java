@@ -5,6 +5,7 @@ import android.app.DatePickerDialog;
 import android.app.TimePickerDialog;
 import android.os.Bundle;
 import android.view.View;
+import android.widget.AdapterView;
 import android.widget.ArrayAdapter;
 import android.widget.Button;
 import android.widget.EditText;
@@ -68,7 +69,8 @@ public class RezervacijaActivity extends AppCompatActivity {
             device = "Naprava";
         }
 
-        txtDeviceTitle.setText("Rezervacija • " + device);
+        txtDeviceTitle.setText("‹  Rezervacija • " + device);
+        txtDeviceTitle.setOnClickListener(v -> finish());
 
         ArrayAdapter<CharSequence> adapter =
                 ArrayAdapter.createFromResource(
@@ -84,11 +86,11 @@ public class RezervacijaActivity extends AppCompatActivity {
         spnService.setAdapter(adapter);
 
         spnService.setOnItemSelectedListener(
-                new android.widget.AdapterView.OnItemSelectedListener() {
+                new AdapterView.OnItemSelectedListener() {
 
                     @Override
                     public void onItemSelected(
-                            android.widget.AdapterView<?> parent,
+                            AdapterView<?> parent,
                             View view,
                             int position,
                             long id) {
@@ -98,7 +100,7 @@ public class RezervacijaActivity extends AppCompatActivity {
 
                     @Override
                     public void onNothingSelected(
-                            android.widget.AdapterView<?> parent) {
+                            AdapterView<?> parent) {
 
                         service = "";
                     }
