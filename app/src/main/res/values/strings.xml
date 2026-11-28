@@ -1,0 +1,47 @@
+<resources>
+
+    <string name="app_name">Moj IT Servis</string>
+
+    <string name="choose_device">Izberite napravo</string>
+    <string name="choose_device_description">Za katero napravo potrebujete servis?</string>
+
+    <string name="computer">Računalnik</string>
+    <string name="phone">Telefon</string>
+    <string name="printer">Tiskalnik</string>
+
+    <string name="computer_description">Računalnik\nDiagnostika, popravilo ali nadgradnja</string>
+    <string name="phone_description">Telefon\nPregled in odprava napak</string>
+    <string name="printer_description">Tiskalnik\nPomoč pri tiskanju in vzdrževanju</string>
+
+    <string name="reservation_help">Kako poteka rezervacija?\nIzberite napravo, izpolnite obrazec in potrdite zahtevek.</string>
+
+    <string name="contact_title">Kontaktni podatki</string>
+    <string name="contact_description">Vnesite podatke za rezervacijo termina.</string>
+
+    <string name="name">Ime in priimek</string>
+    <string name="email">E-poštni naslov</string>
+    <string name="phone_number">Telefon</string>
+    <string name="problem">Opis težave</string>
+
+    <string name="service_type">Vrsta posega</string>
+    <string name="appointment_title">Termin obiska</string>
+    <string name="date">Datum</string>
+    <string name="time">Ura</string>
+
+    <string name="contact_method">Način kontakta</string>
+    <string name="email_contact">E-pošta</string>
+    <string name="call_contact">Telefonski klic</string>
+    <string name="sms_contact">SMS</string>
+
+    <string name="confirm_reservation">POTRDI REZERVACIJO</string>
+    <string name="select_date">Izberite datum</string>
+    <string name="select_time">Izberite uro</string>
+
+    <string-array name="service_types">
+        <item>Diagnostika</item>
+        <item>Popravilo</item>
+        <item>Nadgradnja</item>
+        <item>Drugo</item>
+    </string-array>
+
+</resources>
