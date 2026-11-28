@@ -98,4 +98,8 @@
     <!-- GUMB ZA POTRDITEV -->
     <string name="confirm_reservation">POTRDI REZERVACIJO</string>
 
+    <string name="hint_name">Ana Novak</string>
+    <string name="hint_email">ime@example.si</string>
+    <string name="hint_phone">031 555 123</string>
+    <string name="hint_problem">Opišite težavo...</string>
 </resources>
