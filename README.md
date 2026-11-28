@@ -71,17 +71,25 @@ Spodaj so prikazani posnetki zaslona aplikacije in njenih posameznih funkcionaln
 
 | Začetni zaslon | Izbira naprave |
 |:---:|:---:|
-| ![Zacetni zaslon](screenshots/zacetni-zaslon.png) | ![Izbira naprave](screenshots/izbira-naprave.png) |
+| ![Zacetni zaslon]<img width="1080" height="2103" alt="Screenshot_20261128_173126" src="https://github.com/user-attachments/assets/1bd7f890-0876-4e3d-ae8f-6943ceafbea0" />
+ | ![Izbira naprave]<img width="1080" height="2098" alt="Screenshot_20261128_173217" src="https://github.com/user-attachments/assets/713542b0-3f38-4766-96db-6d26678b4119" />
+ |<img width="1080" height="2111" alt="Screenshot_20261128_173310" src="https://github.com/user-attachments/assets/d4f2cd23-c6fd-462f-ba41-e8b5f7fe5f3c" />
+<img width="1080" height="2114" alt="Screenshot_20261128_173253" src="https://github.com/user-attachments/assets/3d52d6cb-8660-4be5-bde9-e2da537ab692" />
+<img width="1080" height="2102" alt="Screenshot_20261128_173234" src="https://github.com/user-attachments/assets/247a3943-7883-44a3-879a-ab567fbb6202" />
+
 | **Moj IT Servis** | **Izbira računalnika, telefona ali tiskalnika** |
 
 | Obrazec za rezervacijo | Izbira vrste posega |
 |:---:|:---:|
-| ![Obrazec](screenshots/obrazec.png) | ![Vrsta posega](screenshots/spinner.png) |
+| ![Obrazec] | ![Vrsta posega]<img width="1080" height="2107" alt="Screenshot_20261128_173415" src="https://github.com/user-attachments/assets/94e41bda-5d03-4ec1-93bb-73e13ce3978a" />
+<img width="1080" height="2107" alt="Screenshot_20261128_173320" src="https://github.com/user-attachments/assets/ce1ca3e8-3727-4e5d-bf1e-70b588ddea34" />
+ |
 | **Vnos kontaktnih podatkov** | **Spinner – vrsta servisnega posega** |
 
 | Izbira datuma | Izbira ure |
 |:---:|:---:|
-| ![Datum](screenshots/datum.png) | ![Ura](screenshots/ura.png) |
+| <img width="1080" height="2105" alt="Screenshot_20261128_173435" src="https://github.com/user-attachments/assets/936839ea-311a-44ac-8c9f-e73731ec573e" />
+ |
 | **DatePickerDialog** | **TimePickerDialog** |
 
 | Potrditev rezervacije |
