@@ -84,7 +84,7 @@ Spodaj so prikazani posnetki zaslona aplikacije in njenih posameznih funkcionaln
     </td>
     <td align="center" width="50%">
       <strong>Izgled Obrazca</strong><br><br>
-      <img src="https://github.com/user-attachments/assets/713542b0-3f38-4766-96db-6d26678b4119" width="250" alt="Izbira naprave"/>
+      <img width="250" alt="Screenshot_20261128_173217" src="https://github.com/user-attachments/assets/58ea0658-be5b-4b4b-ad15-21c49641b23a" />
       <br>
       Prikazan 1.del obrazca
     </td>
@@ -92,13 +92,13 @@ Spodaj so prikazani posnetki zaslona aplikacije in njenih posameznih funkcionaln
   <tr>
     <td align="center">
       <strong>Izgled obrazca</strong><br><br>
-      <img src="https://github.com/user-attachments/assets/d4f2cd23-c6fd-462f-ba41-e8b5f7fe5f3c" width="250" alt="Obrazec za rezervacijo"/>
+      <img width="1080" height="2102" alt="Screenshot_20261128_173234" src="https://github.com/user-attachments/assets/c9612e76-0290-476b-9e18-f6e352d41d1d" />
       <br>
       Prikazan 2.del obrazca
     </td>
     <td align="center">
       <strong>Izbira vrste posega</strong><br><br>
-      <img src="https://github.com/user-attachments/assets/35d2d6cb-8660-4be5-bd9e-e2da537ab692" width="250" alt="Izbira vrste posega"/>
+      <img width="1080" height="2114" alt="Screenshot_20261128_173253" src="https://github.com/user-attachments/assets/7d7fbe2d-6007-4976-97d7-f7d058d6174b" />
       <br>
       Izbira servisnega posega s pomočjo Spinner.
     </td>
@@ -106,13 +106,13 @@ Spodaj so prikazani posnetki zaslona aplikacije in njenih posameznih funkcionaln
   <tr>
     <td align="center">
       <strong>Izbira datuma</strong><br><br>
-      <img src="https://github.com/user-attachments/assets/247a3943-7883-44a3-879a-ab567fbb6202" width="250" alt="Izbira datuma"/>
+     <img width="1080" height="2111" alt="Screenshot_20261128_173310" src="https://github.com/user-attachments/assets/cbf6db55-6a95-45cf-bc60-c69117a14ed3" />
       <br>
       Izbira termina s pomočjo DatePickerDialog.
     </td>
     <td align="center">
       <strong>Izbira ure</strong><br><br>
-      <img src="https://github.com/user-attachments/assets/94e41bda-5d03-4ec1-93bb-7e13ce3978a" width="250" alt="Izbira ure"/>
+      <img width="1080" height="2107" alt="Screenshot_20261128_173320" src="https://github.com/user-attachments/assets/e9e7255d-1b00-4218-bd6a-d1fc8ee2c468" />
       <br>
       Izbira ure s pomočjo TimePickerDialog.
     </td>
@@ -120,13 +120,13 @@ Spodaj so prikazani posnetki zaslona aplikacije in njenih posameznih funkcionaln
   <tr>
     <td align="center">
       <strong>Potrditev rezervacije</strong><br><br>
-      <img src="https://github.com/user-attachments/assets/ec1ca3e8-3727-4e5d-bf1e-70b588ddea34" width="250" alt="Potrditev rezervacije"/>
+      <img width="1080" height="2107" alt="Screenshot_20261128_173415" src="https://github.com/user-attachments/assets/da536301-2d36-47d3-a136-1a98f2c36b9a" />
       <br>
       Prikaz povzetka in potrditev zahtevka.
     </td>
     <td align="center">
       <strong>Uspešno oddana rezervacija</strong><br><br>
-      <img src="https://github.com/user-attachments/assets/936839ea-311a-44ac-8c9f-e73731ec573e" width="250" alt="Uspešna rezervacija"/>
+      <img width="1080" height="2105" alt="Screenshot_20261128_173435" src="https://github.com/user-attachments/assets/1affd602-9fc9-4cfe-8f2f-1804a147b78a" />
       <br>
       Obvestilo o uspešni potrditvi rezervacije.
     </td>
